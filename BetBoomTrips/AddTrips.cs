@@ -151,5 +151,10 @@ namespace BetBoomTrips
                 }
             }
         }
+
+        private void AddTrips_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

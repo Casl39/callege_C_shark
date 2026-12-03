@@ -12,7 +12,24 @@ C:\Users\10240783\source\repos\BetBoomTrips\BetBoomTrips\obj\Debug\BetBoomTrips.
 C:\Users\10240783\source\repos\BetBoomTrips\BetBoomTrips\obj\Debug\BetBoomTrips.regist.resources
 C:\Users\10240783\source\repos\BetBoomTrips\BetBoomTrips\obj\Debug\BetBoomTrips.vasVidno.resources
 C:\Users\10240783\source\repos\BetBoomTrips\BetBoomTrips\obj\Debug\BetBoomTrips.AddTrips.resources
+<<<<<<< Updated upstream
 C:\Users\10240783\source\repos\BetBoomTrips\BetBoomTrips\obj\Debug\BetBoomTrips.weather.resources
 C:\Users\10240783\source\repos\BetBoomTrips\BetBoomTrips\bin\Debug\Newtonsoft.Json.dll
 C:\Users\10240783\source\repos\BetBoomTrips\BetBoomTrips\bin\Debug\Newtonsoft.Json.xml
 C:\Users\10240783\source\repos\BetBoomTrips\BetBoomTrips\obj\Debug\BetBoomT.084AEAE4.Up2Date
+=======
+C:\Users\10240785\callege_C_shark\BetBoomTrips\bin\Debug\BetBoomTrips.exe.config
+C:\Users\10240785\callege_C_shark\BetBoomTrips\bin\Debug\BetBoomTrips.exe
+C:\Users\10240785\callege_C_shark\BetBoomTrips\bin\Debug\BetBoomTrips.pdb
+C:\Users\10240785\callege_C_shark\BetBoomTrips\obj\Debug\BetBoomTrips.csproj.AssemblyReference.cache
+C:\Users\10240785\callege_C_shark\BetBoomTrips\obj\Debug\BetBoomTrips.exe.config
+C:\Users\10240785\callege_C_shark\BetBoomTrips\obj\Debug\BetBoomTrips.AddTrips.resources
+C:\Users\10240785\callege_C_shark\BetBoomTrips\obj\Debug\BetBoomTrips.Afto.resources
+C:\Users\10240785\callege_C_shark\BetBoomTrips\obj\Debug\BetBoomTrips.regist.resources
+C:\Users\10240785\callege_C_shark\BetBoomTrips\obj\Debug\BetBoomTrips.Properties.Resources.resources
+C:\Users\10240785\callege_C_shark\BetBoomTrips\obj\Debug\BetBoomTrips.vasVidno.resources
+C:\Users\10240785\callege_C_shark\BetBoomTrips\obj\Debug\BetBoomTrips.csproj.GenerateResource.cache
+C:\Users\10240785\callege_C_shark\BetBoomTrips\obj\Debug\BetBoomTrips.csproj.CoreCompileInputs.cache
+C:\Users\10240785\callege_C_shark\BetBoomTrips\obj\Debug\BetBoomTrips.exe
+C:\Users\10240785\callege_C_shark\BetBoomTrips\obj\Debug\BetBoomTrips.pdb
+>>>>>>> Stashed changes

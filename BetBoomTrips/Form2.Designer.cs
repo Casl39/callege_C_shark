@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(regist));
-            this.full_name = new System.Windows.Forms.TextBox();
+            this.fullName = new System.Windows.Forms.TextBox();
             this.male = new System.Windows.Forms.RadioButton();
             this.female = new System.Windows.Forms.RadioButton();
             this.born = new System.Windows.Forms.DateTimePicker();
@@ -40,7 +40,7 @@
             this.label3 = new System.Windows.Forms.Label();
             this.number = new System.Windows.Forms.MaskedTextBox();
             this.label4 = new System.Windows.Forms.Label();
-            this.signIn = new System.Windows.Forms.Button();
+            this.signUpButton = new System.Windows.Forms.Button();
             this.loginSign = new System.Windows.Forms.TextBox();
             this.password1 = new System.Windows.Forms.TextBox();
             this.password2 = new System.Windows.Forms.TextBox();
@@ -54,12 +54,12 @@
             this.back = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
-            // full_name
+            // fullName
             // 
-            this.full_name.Location = new System.Drawing.Point(108, 77);
-            this.full_name.Name = "full_name";
-            this.full_name.Size = new System.Drawing.Size(159, 20);
-            this.full_name.TabIndex = 0;
+            this.fullName.Location = new System.Drawing.Point(108, 77);
+            this.fullName.Name = "fullName";
+            this.fullName.Size = new System.Drawing.Size(159, 20);
+            this.fullName.TabIndex = 0;
             // 
             // male
             // 
@@ -165,15 +165,15 @@
             this.label4.TabIndex = 10;
             this.label4.Text = "Введите свой номер телефона";
             // 
-            // signIn
+            // signUpButton
             // 
-            this.signIn.Location = new System.Drawing.Point(121, 444);
-            this.signIn.Name = "signIn";
-            this.signIn.Size = new System.Drawing.Size(131, 25);
-            this.signIn.TabIndex = 11;
-            this.signIn.Text = "Зарегистрироваться";
-            this.signIn.UseVisualStyleBackColor = true;
-            this.signIn.Click += new System.EventHandler(this.signIn_Click);
+            this.signUpButton.Location = new System.Drawing.Point(121, 444);
+            this.signUpButton.Name = "signUpButton";
+            this.signUpButton.Size = new System.Drawing.Size(131, 25);
+            this.signUpButton.TabIndex = 11;
+            this.signUpButton.Text = "Зарегистрироваться";
+            this.signUpButton.UseVisualStyleBackColor = true;
+            this.signUpButton.Click += new System.EventHandler(this.signIn_Click);
             // 
             // loginSign
             // 
@@ -299,7 +299,7 @@
             this.Controls.Add(this.password2);
             this.Controls.Add(this.password1);
             this.Controls.Add(this.loginSign);
-            this.Controls.Add(this.signIn);
+            this.Controls.Add(this.signUpButton);
             this.Controls.Add(this.label4);
             this.Controls.Add(this.number);
             this.Controls.Add(this.label3);
@@ -310,7 +310,7 @@
             this.Controls.Add(this.born);
             this.Controls.Add(this.female);
             this.Controls.Add(this.male);
-            this.Controls.Add(this.full_name);
+            this.Controls.Add(this.fullName);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "regist";
             this.Text = "Регистрация";
@@ -322,7 +322,7 @@
 
         #endregion
 
-        private System.Windows.Forms.TextBox full_name;
+        private System.Windows.Forms.TextBox fullName;
         private System.Windows.Forms.RadioButton male;
         private System.Windows.Forms.RadioButton female;
         private System.Windows.Forms.DateTimePicker born;
@@ -333,7 +333,7 @@
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.MaskedTextBox number;
         private System.Windows.Forms.Label label4;
-        private System.Windows.Forms.Button signIn;
+        private System.Windows.Forms.Button signUpButton;
         private System.Windows.Forms.TextBox loginSign;
         private System.Windows.Forms.TextBox password1;
         private System.Windows.Forms.TextBox password2;

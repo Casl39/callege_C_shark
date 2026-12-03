@@ -233,6 +233,7 @@
             this.ImeMode = System.Windows.Forms.ImeMode.Off;
             this.Name = "AddTrips";
             this.Text = "AddTrips";
+            this.Load += new System.EventHandler(this.AddTrips_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 
