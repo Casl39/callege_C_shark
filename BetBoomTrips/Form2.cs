@@ -51,7 +51,7 @@ namespace BetBoomTrips
                 MessageBox.Show("Напишите номер телефона", "Пустые поля", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
-            if(!Regex.IsMatch(password1.Text, @"^(?=.* [A - Z])(?=.*\d).{ 6,}$"))
+            if(!Regex.IsMatch(password1.Text, @"^(?=.*[A-Z])(?=.*\d).{6,}$")) //ASDFGHJNBVVCDDFk
             {
                 MessageBox.Show("Ваш пароль слишком простой", "Пароль", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;

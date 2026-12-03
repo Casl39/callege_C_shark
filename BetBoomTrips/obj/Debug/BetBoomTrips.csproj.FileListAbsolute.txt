@@ -12,3 +12,7 @@ C:\Users\10240783\source\repos\BetBoomTrips\BetBoomTrips\obj\Debug\BetBoomTrips.
 C:\Users\10240783\source\repos\BetBoomTrips\BetBoomTrips\obj\Debug\BetBoomTrips.regist.resources
 C:\Users\10240783\source\repos\BetBoomTrips\BetBoomTrips\obj\Debug\BetBoomTrips.vasVidno.resources
 C:\Users\10240783\source\repos\BetBoomTrips\BetBoomTrips\obj\Debug\BetBoomTrips.AddTrips.resources
+C:\Users\10240783\source\repos\BetBoomTrips\BetBoomTrips\obj\Debug\BetBoomTrips.weather.resources
+C:\Users\10240783\source\repos\BetBoomTrips\BetBoomTrips\bin\Debug\Newtonsoft.Json.dll
+C:\Users\10240783\source\repos\BetBoomTrips\BetBoomTrips\bin\Debug\Newtonsoft.Json.xml
+C:\Users\10240783\source\repos\BetBoomTrips\BetBoomTrips\obj\Debug\BetBoomT.084AEAE4.Up2Date
