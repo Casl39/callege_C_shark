@@ -15,7 +15,7 @@ namespace BetBoomTrips
     public partial class weather : Form
     {
         private HttpClient client = new HttpClient();
-        private const string API_KEY = "2313b087e33421302d01fc7b0c86c4ec";
+        private const string API_KEY = "";
         public weather() 
         {
             InitializeComponent();
