@@ -52,11 +52,7 @@ namespace BetBoomTrips
                 MessageBox.Show("Напишите номер телефона", "Пустые поля", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
-<<<<<<< Updated upstream
-            if(!Regex.IsMatch(password1.Text, @"^(?=.*[A-Z])(?=.*\d).{6,}$")) //ASDFGHJNBVVCDDFk
-=======
             if(!Regex.IsMatch(password1.Text, @"^(?=.*[A-Z])(?=.*\d).{6,}$"))
->>>>>>> Stashed changes
             {
                 MessageBox.Show("Ваш пароль слишком простой", "Пароль", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
@@ -75,8 +71,8 @@ namespace BetBoomTrips
             string connectingString = @"Data Source=(localdb)\mssqllocaldb;Initial Catalog=TourismDB;Integrated Security=True";
 
 
-            string query = @"INSERT INTO dbo.Trips (title, description, price, destination, duration,image_filename, start_date, end_date, created_at) 
-                     VALUES (@title, @description, @price, @destination, @duration, @img_filename, @start_date, @end_date, @created_at)";
+            string query = @"INSERT INTO dbo.Users (FULLname, gender, date, email, login, password, question, answer, number, created_at) 
+                     VALUES (@FULLname, @gender, @date, @email, @login, @password, @question, @answer, @number, @created_at)";
 
             using (SqlConnection connection = new SqlConnection(connectingString))
             {
@@ -109,11 +105,11 @@ namespace BetBoomTrips
 
                         if (result > 0)
                         {
-                            MessageBox.Show("Поездка добавлена", "Успех");
+                            MessageBox.Show("Пользователь добавлен", "Успех");
                         }
                         else
                         {
-                            MessageBox.Show("Поездка не добавлена ", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                            MessageBox.Show("Пользователь не добавлен ", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Error);
                         }
                     }
                 }

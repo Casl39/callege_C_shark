@@ -136,6 +136,7 @@
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "Afto";
             this.Text = "Авторизация";
+            this.Load += new System.EventHandler(this.Afto_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 

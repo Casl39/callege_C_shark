@@ -37,7 +37,7 @@ namespace BetBoomTrips
             }
             foreach (DataRow row in AppData.userSet.Tables[0].Rows)
             {
-                if (row["lodin"].ToString() == login.Text)
+                if (row["login"].ToString() == login.Text)
                 {
                     if (row["password"].ToString() == password.Text)
                     {
@@ -106,6 +106,11 @@ namespace BetBoomTrips
             regist regist = new regist();
             regist.Show();
             this.Hide();
+        }
+
+        private void Afto_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }
